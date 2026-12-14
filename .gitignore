@@ -2,3 +2,6 @@
 *
 !.gitignore
 !jee-porto.html
+!index.html
+!karya/
+!karya/**
